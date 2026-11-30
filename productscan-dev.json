@@ -1,8 +1,8 @@
 {
   "channel": "dev",
-  "versionCode": 25,
-  "versionName": "1.2.22",
-  "notes": "Amin Tech Product Scan 1.2.22",
-  "apkUrl": "https://raw.githubusercontent.com/Moamin1987/amintech-products-updates/main/ProductScan-1.2.22.apk",
-  "sha256": "65945a6569973b9bf93e1e9d7fc694e42a515283698fcd62fc5ff20168665b6e"
+  "versionCode": 26,
+  "versionName": "1.2.23",
+  "notes": "Amin Tech Product Scan 1.2.23",
+  "apkUrl": "https://raw.githubusercontent.com/Moamin1987/amintech-products-updates/main/ProductScan-1.2.23.apk",
+  "sha256": "0dbc915643601decbbfcd331674bb40b790803357baf5f4522615fc5831dab24"
 }
